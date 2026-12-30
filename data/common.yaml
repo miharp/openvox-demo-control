@@ -1,7 +1,7 @@
 ---
-# OpenVox Server comes from the openvox8 collection, as ovadm installed it.
+# OpenVox Server comes from the openvox9 collection, as ovadm installed it.
 # No version is pinned, so the first Puppet run keeps what ovadm installed.
-openvox_server::collection: 'openvox8'
+openvox_server::collection: 'openvox9'
 
 # codavox on every server that compiles catalogs. basedir is r10k's basedir.
 codavox::package_ensure: '0.12.0'
